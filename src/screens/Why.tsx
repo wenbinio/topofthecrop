@@ -292,6 +292,7 @@ export default function Why({ bundle }: { bundle: FieldBundle }) {
             testId="why-reasons"
           />
         </div>
+        <p className="my-2 text-body text-ink-soft" data-testid="why-ranking">{t("why.ranking")}</p>
         {found.length ? (
           <div className="my-2" data-testid="why-path">
             <h3 className="text-small font-bold uppercase tracking-wider text-ink-soft">{t("why.found")}</h3>

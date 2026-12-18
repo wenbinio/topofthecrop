@@ -1,10 +1,20 @@
 # Top of the Crop
 
-**What should I plant after the wheat?** A phone web app that helps a durum wheat farmer in the Bradano river valley (Basilicata, southern Italy) compare crop rotations for their own field using NASA Earth observations, and check the answer locally before sowing.
+**What should I plant after wheat?** Compare three-year rotations for a durum wheat field in the Bradano valley of southern Italy.
 
-- **Live app:** https://wenbinio.github.io/topofthecrop/ (demo field: https://wenbinio.github.io/topofthecrop/#/questions?f=genzano-demo)
+[Try the Genzano field](https://wenbinio.github.io/topofthecrop/#/questions?f=genzano-demo) · [How the scoring works](docs/scoring.md) · [Data sources](DATA_SOURCES.md)
+
+The app filters rotations using the previous crop and farm constraints, then ranks them using crop figures and the farmer’s priorities. NASA observations help explain field conditions. They do not change the ranking.
+
+- **Live app:** https://wenbinio.github.io/topofthecrop/
 - **Event:** NASA International Space Apps Challenge 2026, challenge [Field Shift: Adapting Farms with NASA Data](https://www.spaceappschallenge.org/2026/challenges/adapting-farms-with-nasa-data/)
 - **Team:** Top of the Crop
+
+<p align="center">
+  <a href="https://wenbinio.github.io/topofthecrop/#/options?f=genzano-demo&amp;p=income%2Cwater"><img src="docs/genzano.jpg" width="320" alt="Genzano demo with income first and water second. The chickpea plan includes a low-confidence warning."></a>
+</p>
+
+*Sample field with illustrative figures. The confidence note identifies the yields and costs to verify locally.*
 
 ## The problem
 

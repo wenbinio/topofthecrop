@@ -429,6 +429,17 @@ describe("Field timelapse (Your field from space)", () => {
 });
 
 describe("Why: the reasons first, sources one tap away", () => {
+  it.each([
+    ["en", "Satellite observations describe your field and do not change the order."],
+    ["it", "Le osservazioni satellitari descrivono il campo e non cambiano l’ordine."],
+  ])("explains the role of observations before showing field data (%s)", async (lang, copy) => {
+    renderAt(`/why/chickpea-durum-durum?f=genzano-demo&p=income,water&g=${lang}`);
+    const note = await screen.findByTestId("why-ranking");
+    expect(note).toHaveTextContent(copy);
+    const findings = screen.getByTestId("why-path");
+    expect(note.compareDocumentPosition(findings) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+
   it("opens with why it is suggested, before the numbers, and shows no dataset until a Source is tapped", async () => {
     renderAt("/why/chickpea-durum-durum?f=genzano-demo&p=income,water");
     const reasons = await screen.findByRole("heading", { name: "Why this option" });

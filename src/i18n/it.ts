@@ -747,6 +747,7 @@ export const it: Dict = {
   "strips.fit.rain.faba": "{mm} mm di pioggia da ottobre a maggio ({dry} mm in annata secca): il favino vuole circa la stessa acqua del grano duro.",
   "strips.fit.rain.other": "{mm} mm di pioggia da ottobre a maggio ({dry} mm in annata secca).",
   // Storyboard flow (tabs, plan hub, intercrop map), written by Gemini Hydrogen.
+  "why.ranking": "I vincoli della tua azienda restringono la scelta. Ordiniamo le rotazioni rimaste in base alle tue priorità e ai dati di ogni coltura. Le osservazioni satellitari descrivono il campo e non cambiano l’ordine.",
   "why.found": "Cosa hanno trovato i dati",
   "today.weather": "Annata normale, secca e la più secca",
   "limit.no-irrigation.def": "Non hai acqua per irrigare. Tutte le rotazioni nell'app si basano già solo sulla pioggia, quindi per ora non cambia nulla.",

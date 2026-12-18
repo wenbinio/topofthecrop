@@ -764,6 +764,7 @@ export const en = {
   "strips.fit.rain.chickpea": "{mm} mm of rain from October to May ({dry} mm in a dry year): enough for chickpea, which needs little water.",
   "strips.fit.rain.faba": "{mm} mm of rain from October to May ({dry} mm in a dry year): faba bean needs about as much as durum.",
   "strips.fit.rain.other": "{mm} mm of rain from October to May ({dry} mm in a dry year).",
+  "why.ranking": "Your farm’s limits narrow the choices. We rank the remaining crops by your priorities and the figures for each crop. Satellite observations describe your field and do not change the order.",
   "why.found": "What the data found",
   "today.weather": "Usual, dry and driest years",
   "limit.no-irrigation.def": "You have no water to irrigate. Every rotation in the app already relies on rain alone, so this changes nothing yet.",
